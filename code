@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pet Adoption & Rescue</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #fff8f0;
+    }
+    header {
+        background-color: #ff6f61;
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+        font-size: 1.5em;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    nav {
+        text-align: center;
+        background-color: #ff9671;
+        padding: 10px 0;
+    }
+    nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav a:hover {
+        text-decoration: underline;
+    }
+    .hero {
+        text-align: center;
+        padding: 40px;
+        background-image: url('https://images.unsplash.com/photo-1558788353-f76d92427f16');
+        background-size: cover;
+        background-position: center;
+        color: white;
+        text-shadow: 2px 2px 5px black;
+    }
+    .hero h1 {
+        font-size: 3em;
+        margin-bottom: 10px;
+    }
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 20px;
+    }
+    .card {
+        background: white;
+        width: 250px;
+        margin: 15px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        overflow: hidden;
+        transition: 0.3s;
+    }
+    .card:hover {
+        transform: scale(1.05);
+    }
+    .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+    .card-content {
+        padding: 15px;
+        text-align: center;
+    }
+    .card-content h3 {
+        color: #ff6f61;
+        margin-bottom: 10px;
+    }
+    .card-content button {
+        background-color: #ff6fcolor: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    .card-content button:hover {
+        background-color: #ff3b2e;
+    }
+    footer {
+        background-color: #ff9671;
+        text-align: center;
+        padding: 15px;
+        color: white;
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    🐾 Pet Adoption & Animal Rescue 🐾
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="https://docs.google.com/forms/d/1NgSYanG-EAgJnutw8FF7lc7EiyksCIMF7Bnkq4Pg8Wk/edit">Adopt</a>
+    <a href="#">Rescue Stories</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Find Your New Best Friend</h1>
+    <p>Adopt a pet today and give them a loving home.</p>
+</section>
+
+<section class="container">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16" alt="Dog">
+        <div class="card-content">
+            <h3>Buddy</h3>
+            <p>2-year-old playful Labrador</p>
+            <button onclick="adoptPet('Buddy')">Adopt Me</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131" alt="Cat">
+        <div class="card-content">
+            <h3>Luna</h3>
+            <p>Calm and loving Persian Cat</p>
+            <button onclick="adoptPet('Luna')">Adopt Me</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d" alt="Dog">
+        <div class="card-content">
+            <h3>Charlie</h3>
+            <p>Friendly Golden Retriever</p>
+            <button onclick="adoptPet('Charlie')">Adopt Me</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    &copy; 2025 Pet Adoption & Rescue | Made with ❤ for animals
+</footer>
+
+<script>
+    function adoptPet(name) {
+        alert("Thank you for choosing to adopt " + name + "! Please visit the adopt section and fill the google form. We will contact you soon!.");
+    }
+</script>
+
+</body>
+</html>
